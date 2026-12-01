@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/playlists.json
+data/*.tmp
+exports/*.txt

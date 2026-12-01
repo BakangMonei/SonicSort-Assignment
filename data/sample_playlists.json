@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Favourite Songs",
+    "songs": [
+      {"name": "Perfect", "singer": "Ed Sheeran", "genre": "Pop"},
+      {"name": "Halo", "singer": "Beyoncé", "genre": "R&B"}
+    ]
+  },
+  {
+    "name": "Workout Music",
+    "songs": [
+      {"name": "Stronger", "singer": "Kanye West", "genre": "Hip-Hop"}
+    ]
+  },
+  {
+    "name": "Quiet Moments",
+    "songs": []
+  }
+]
